@@ -1,0 +1,396 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #c8d5d9 ;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        
+
+        .dashboard-contenedor {
+            display: flex;
+            gap: 20px;
+            max-width: 1400px;
+        }
+
+        /* Barra lateral */
+
+        .barra-lateral {
+            background: linear-gradient(180deg, #4a6661 0%, #3d5752 100%);
+            width: 220px;
+            border-radius: 20px;
+            padding: 30px 20px;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .perfil {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .perfil-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: white;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .perfil-img svg {
+            width: 50px;
+            height: 50px;
+            color: #4a6661;
+        }
+
+        .perfil-nombre {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .perfil-email {
+            font-size: 11px;
+            opacity: 0.8;
+        }
+
+        .menu {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .menu li {
+            margin-bottom: 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 13px;
+            opacity: 0.7;
+            
+            padding: 12px 15px;
+    border-radius: 10px;
+    transition: all 0.3s;
+        }
+
+        .menu a:hover,
+        .menu a.active {
+            background: white;
+    color: #2d4440;
+        }
+
+        .menu-icon {
+            width: 20px;
+            height: 20px;
+            color: #d4a547;
+        }
+
+        .menu a.active .menu-icon {
+    color: #d4a547;
+}
+
+        .usuarios-activos {
+            margin-top: 40px;
+        }
+
+        .usuarios-activos-titulo {
+            font-size: 11px;
+            color: #a89665;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .usuarios-avatars {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+
+        .usuario-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            border: 2px solid #3d5752;
+        }
+
+        .fondo-avatars{
+            background: #d4a547; 
+            color: white; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: 12px; 
+            font-weight: bold;
+
+        }
+
+        .mapa-mini {
+            width: 100%;
+            height: 100px;
+            background: #2d4440;
+            border-radius: 10px;
+            padding: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mapa-img {
+            position: relative;
+
+            width: 100%;
+            height: 80px;
+            
+        }
+
+        /* Contenido principal */
+        .contenido-main {
+            flex: 1;
+        }
+
+        /* Cards superiores */
+        .card-superior {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .card-pequenia {
+            background: #4a6661;
+            padding: 20px;
+            border-radius: 15px;
+            color: white;
+            min-width: 200px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .yellow {
+            background: #d4a547;
+        }
+
+        .card-pequenia p {
+            font-size: 13px;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .card-pequenia h2 {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .avion-img {
+            position: absolute;
+            right: 0px;
+            bottom: 0px;
+            width: 120px;
+            height: 80px;
+            
+        }
+
+        /* Grid de contenido */
+        .contenido-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .card-titulo {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2d4440;
+            margin-bottom: 20px;
+        }
+
+
+
+        /* Last Trips */
+        .trips-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #999;
+            margin-bottom: 15px;
+            padding: 0 10px;
+        }
+
+        .trip-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 10px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .trip-item:last-child {
+            border-bottom: none;
+        }
+
+        .trip-usuario {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .trip-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        .trip-informacion h4 {
+            font-size: 13px;
+            color: #2d4440;
+            margin-bottom: 3px;
+        }
+
+        .trip-informacion p {
+            font-size: 11px;
+            color: #999;
+        }
+
+        .trip-badge {
+            background: #d4a547;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .trip-precio {
+            font-size: 14px;
+            font-weight: 600;
+            color: #2d4440;
+        }
+
+        /* Statistics */
+        .chart-bars {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            height: 200px;
+            margin-top: 20px;
+        }
+
+        .bar-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bar {
+            width: 25px;
+            background: linear-gradient(180deg, #d4a547 0%, #c99c35 100%);
+            border-radius: 5px 5px 0 0;
+            position: relative;
+        }
+
+        .bar-label {
+            font-size: 11px;
+            color: #999;
+        }
+
+        /* Flight Share - Donut Chart */
+        .donut-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 250px;
+            position: relative;
+        }
+
+        .donut-chart {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: conic-gradient(
+                #d4a547 0deg 130deg,
+                #4a6661 130deg 230deg,
+                #5ba8a5 230deg 360deg
+            );
+            position: relative;
+        }
+
+        .donut-hole {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .donut-label {
+            font-size: 11px;
+            color: #999;
+        }
+
+    
+
+
+        .schedule-chart {
+            height: 250px;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .chart-line {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .info-badge {
+            position: absolute;
+            top: 20px;
+            right: 50px;
+            background: #4a6661;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 11px;
+        }
+
+        .meses-labels {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 10px;
+            font-size: 11px;
+            color: #999;
+        }

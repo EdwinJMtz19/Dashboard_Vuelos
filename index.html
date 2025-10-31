@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Avion</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+
+    <div class="dashboard-contenedor">
+        
+        <aside class="barra-lateral">
+
+
+            <div class="perfil">
+
+
+
+                <div class="perfil-img">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                </div>
+                <div class="perfil-nombre">ALEX JOHNSON</div>
+                <div class="perfil-email">alex.johnson@gmail.com</div>
+
+            </div>
+
+
+
+
+
+            <ul class="menu">
+                <li>
+                    <a href="#" class="active">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                        DASHBOARD
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                        </svg>
+                        FLIGHTS
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                        </svg>
+                        WALLET
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        REPORTS
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                        STATISTICS
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#">
+                        <svg class="menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        SETTINGS
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="usuarios-activos">
+                <div class="usuarios-activos-titulo">ACTIVE USERS</div>
+                <div class="usuarios-avatars">
+                    <img src="https://i.pravatar.cc/100?img=1" class="usuario-avatar">
+                    <img src="https://i.pravatar.cc/100?img=2" class="usuario-avatar">
+                    <img src="https://i.pravatar.cc/100?img=3" class="usuario-avatar">
+                    <img src="https://i.pravatar.cc/100?img=4" class="usuario-avatar">
+                    <div class="usuario-avatar fondo-avatars" >+70</div>
+                </div>
+                <div class="mapa-mini">
+                    <img src="mapa.png" class="mapa-img">
+                </div>
+            </div>
+
+        </aside>
+
+        
+        <main class="contenido-main">
+            
+            <div class="card-superior">
+                <div class="card-pequenia yellow">
+                    <p>Boeing 787</p>
+                    <h2>$548</h2>
+
+                    <img src="avion.png" class="avion-img">
+
+
+                </div>
+                <div class="card-pequenia">
+                    <p>Airbus 811</p>
+                    <h2>$620</h2>
+
+                    <img src="avion.png" class="avion-img">
+                    
+
+                </div>
+                <div class="card-pequenia">
+                    <p>Total Flights</p>
+                    <h2>850</h2>
+
+                    <img src="mapa.png" class="avion-img">
+                    
+                    
+                </div>
+            </div>
+
+            
+            <div class="contenido-grid">
+                
+                <div class="card">
+                    <div class="card-titulo">Last Trips</div>
+                    <p style="font-size: 11px; color: #999; margin-bottom: 15px;">Overview of latest month</p>
+                    
+                    <div class="trips-header">
+                        <span style="flex: 1;">Members</span>
+                        <span style="width: 80px ; text-align: center;"> Flight</span>
+                        <span style="width: 120px; text-align: center;"> Total Members </span>
+                        <span style="width: 80px; text-align: right;">Ticket Price</span>
+                    </div>
+
+                    <div class="trip-item">
+                        <div class="trip-user">
+                            <img src="https://i.pravatar.cc/100?img=11" alt="John Doe" class="trip-avatar">
+                            <div class="trip-informacion">
+                                <h4>John Doe</h4>
+                                <p>john.doe@gmail.com</p>
+                            </div>
+                        </div>
+                        <span style="width: 80px; text-align: center; font-size: 12px; color: #666;">Qatar</span>
+                        <div style="width: 120px; display: flex; justify-content: center;">
+                            <span class="trip-badge">1</span>
+                        </div>
+                        <div class="trip-precio" style="width: 80px; text-align: right;">$546</div>
+                    </div>
+
+                    <div class="trip-item">
+                        <div class="trip-usuario">
+                            <img src="https://i.pravatar.cc/100?img=45" alt="Maria Lomes" class="trip-avatar">
+                            <div class="trip-informacion">
+                                <h4>Maria Lomes</h4>
+                                <p>Maria_lo@gmail.com</p>
+                            </div>
+                        </div>
+                        <span style="width: 80px; text-align: center; font-size: 12px; color: #666;">Emirates</span>
+                        <div style="width: 120px; display: flex; justify-content: center;">
+                            <span class="trip-badge">2</span>
+                        </div>
+                        <div class="trip-precio" style="width: 80px; text-align: right;">$556</div>
+                    </div>
+                </div>
+
+                <!-- Statistics -->
+                <div class="card">
+                    <div class="card-titulo">Statistics</div>
+                    <div class="chart-bars">
+                        <div class="bar-group">
+                            <div class="bar" style="height: 120px;"></div>
+                            <span class="bar-label">Jan</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 80px;"></div>
+                            <span class="bar-label">Feb</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 140px;"></div>
+                            <span class="bar-label">Mar</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 95px;"></div>
+                            <span class="bar-label">Apr</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 170px;"></div>
+                            <span class="bar-label">May</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 110px;"></div>
+                            <span class="bar-label">Jun</span>
+                        </div>
+                    </div>
+                </div>
+
+ 
+
+                <div class="card">
+                    <div class="card-titulo">Flights Share</div>
+                    <div class="donut-container">
+                        <div class="donut-chart">
+                            <div class="donut-hole">
+                                <div class="donut-label">Flight Share</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <div class="card-titulo">Flights Schedule</div>
+                    <div class="schedule-chart">
+                        <div class="info-badge">3500 Passengers</div>
+                        <svg class="chart-line" viewBox="0 0 400 200">
+                  
+
+                            <line x1="0" y1="40" x2="400" y2="40" stroke="#f0f0f0" stroke-width="1"/>
+                            <line x1="0" y1="80" x2="400" y2="80" stroke="#f0f0f0" stroke-width="1"/>
+                            <line x1="0" y1="120" x2="400" y2="120" stroke="#f0f0f0" stroke-width="1"/>
+                            <line x1="0" y1="160" x2="400" y2="160" stroke="#f0f0f0" stroke-width="1"/>
+                            
+                            
+                            <path d="M 0,140 Q 65,100 130,110 T 260,90 T 400,100" 
+                                  stroke="#2d4440" stroke-width="2" fill="none"/>
+                            
+                           
+                            <path d="M 0,120 Q 65,80 130,95 T 260,65 T 400,75" 
+                                  stroke="#d4a547" stroke-width="2" fill="none"/>
+                            
+                            
+                            <path d="M 0,160 Q 65,130 130,140 T 260,130 T 400,140 L 400,180 L 0,180 Z" 
+                                  fill="#f5ebe0" opacity="0.5"/>
+                            
+                           
+                            <circle cx="260" cy="65" r="5" fill="#d4a547"/>
+                        </svg>
+                        <div class="meses-labels">
+                            <span>Jan</span>
+                            <span>Feb</span>
+                            <span>Mar</span>
+                            <span>Apr</span>
+                            <span>May</span>
+                            <span>Jun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
